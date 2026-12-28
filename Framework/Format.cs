@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Globalization;
 
-namespace SignatureMaker.Framwork
+namespace SignatureMaker.Framework
 {
     public class Format
     {
@@ -77,7 +77,7 @@ namespace SignatureMaker.Framwork
             return compareArray;
         }
 
-        // Inserts a space between every two characets in a string.
+        // Inserts a space between every two characters in a string.
         public static string FormatSpacing(string arrayOfBytes)
         {
             arrayOfBytes = arrayOfBytes.Replace(" ", "");
@@ -175,7 +175,7 @@ namespace SignatureMaker.Framwork
             return createdArray;
         }
 
-        // Creates a "half byte" mask with the given array of bytes, treats two characers as one.
+        // Creates a "half byte" mask with the given array of bytes, treats two characters as one.
         public static string CreateHalfMask(string arrayOfBytes)
         {
             arrayOfBytes = arrayOfBytes.Replace(" ", "");

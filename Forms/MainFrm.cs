@@ -5,7 +5,7 @@ using System.Windows.Forms;
 using System.Globalization;
 using System.Collections.Generic;
 using System.Runtime.InteropServices;
-using SignatureMaker.Framwork;
+using SignatureMaker.Framework;
 
 namespace SignatureMaker
 {
@@ -39,7 +39,7 @@ namespace SignatureMaker
 
         private void MainFrm_Load(object sender, EventArgs e)
         {
-            this.Text = Framework.Assembly.GetTitle();
+            this.Text = Assembly.GetTitle();
             LoadProcesses();
         }
 
@@ -227,7 +227,7 @@ namespace SignatureMaker
 
                 if (process != null)
                 {
-                    IntPtr addressPointer = (IntPtr)(Framework.Assembly.Is64Bit() ? Int64.Parse(addressStr, NumberStyles.HexNumber) : Int32.Parse(addressStr, NumberStyles.HexNumber));
+                    IntPtr addressPointer = (IntPtr)(Assembly.Is64Bit() ? Int64.Parse(addressStr, NumberStyles.HexNumber) : Int32.Parse(addressStr, NumberStyles.HexNumber));
 
                     byte[] foundBytes = ReadMemory(process.Handle, addressPointer, (Int32)LengthBx.Value);
 

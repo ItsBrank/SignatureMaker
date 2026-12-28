@@ -30,41 +30,43 @@ namespace SignatureMaker
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AboutFrm));
-            GitHubLbl = new System.Windows.Forms.Label();
+            RepoLbl = new System.Windows.Forms.Label();
             IconsLbl = new System.Windows.Forms.Label();
             VersionLbl = new System.Windows.Forms.Label();
             ArchetypeLbl = new System.Windows.Forms.Label();
-            GitHubTitle = new System.Windows.Forms.Label();
-            IconsTitle = new System.Windows.Forms.Label();
-            VersionTitle = new System.Windows.Forms.Label();
-            ArchetypeTitle = new System.Windows.Forms.Label();
+            RepoTitleLbl = new System.Windows.Forms.Label();
+            IconsTitleLbl = new System.Windows.Forms.Label();
+            VersionTitleLbl = new System.Windows.Forms.Label();
+            ArchetypeTitleLbl = new System.Windows.Forms.Label();
             SuspendLayout();
             // 
-            // GitHubLbl
+            // RepoLbl
             // 
-            GitHubLbl.BackColor = System.Drawing.Color.Transparent;
-            GitHubLbl.Cursor = System.Windows.Forms.Cursors.Hand;
-            GitHubLbl.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Underline);
-            GitHubLbl.ForeColor = System.Drawing.Color.DodgerBlue;
-            GitHubLbl.Location = new System.Drawing.Point(103, 69);
-            GitHubLbl.Name = "GitHubLbl";
-            GitHubLbl.Size = new System.Drawing.Size(255, 30);
-            GitHubLbl.TabIndex = 10;
-            GitHubLbl.Text = "www.github.com/ItsBrank/SignatureMaker";
-            GitHubLbl.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            GitHubLbl.Click += GitHubLbl_Click;
+            RepoLbl.AutoEllipsis = true;
+            RepoLbl.BackColor = System.Drawing.Color.Transparent;
+            RepoLbl.Cursor = System.Windows.Forms.Cursors.Hand;
+            RepoLbl.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Underline);
+            RepoLbl.ForeColor = System.Drawing.Color.DodgerBlue;
+            RepoLbl.Location = new System.Drawing.Point(103, 69);
+            RepoLbl.Name = "RepoLbl";
+            RepoLbl.Size = new System.Drawing.Size(265, 30);
+            RepoLbl.TabIndex = 10;
+            RepoLbl.Text = "Loading...";
+            RepoLbl.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            RepoLbl.Click += RepoLbl_Click;
             // 
             // IconsLbl
             // 
+            IconsLbl.AutoEllipsis = true;
             IconsLbl.BackColor = System.Drawing.Color.Transparent;
             IconsLbl.Cursor = System.Windows.Forms.Cursors.Hand;
             IconsLbl.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Underline);
             IconsLbl.ForeColor = System.Drawing.Color.DodgerBlue;
             IconsLbl.Location = new System.Drawing.Point(103, 99);
             IconsLbl.Name = "IconsLbl";
-            IconsLbl.Size = new System.Drawing.Size(255, 30);
+            IconsLbl.Size = new System.Drawing.Size(265, 30);
             IconsLbl.TabIndex = 9;
-            IconsLbl.Text = "www.remixicon.com";
+            IconsLbl.Text = "Loading...";
             IconsLbl.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             IconsLbl.Click += IconsLbl_Click;
             // 
@@ -74,7 +76,7 @@ namespace SignatureMaker
             VersionLbl.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             VersionLbl.Location = new System.Drawing.Point(103, 39);
             VersionLbl.Name = "VersionLbl";
-            VersionLbl.Size = new System.Drawing.Size(255, 30);
+            VersionLbl.Size = new System.Drawing.Size(265, 30);
             VersionLbl.TabIndex = 7;
             VersionLbl.Text = "v0.0";
             VersionLbl.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -85,68 +87,68 @@ namespace SignatureMaker
             ArchetypeLbl.Font = new System.Drawing.Font("Segoe UI", 9.75F);
             ArchetypeLbl.Location = new System.Drawing.Point(103, 9);
             ArchetypeLbl.Name = "ArchetypeLbl";
-            ArchetypeLbl.Size = new System.Drawing.Size(255, 30);
+            ArchetypeLbl.Size = new System.Drawing.Size(265, 30);
             ArchetypeLbl.TabIndex = 6;
             ArchetypeLbl.Text = "x0";
             ArchetypeLbl.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // GitHubTitle
+            // RepoTitleLbl
             // 
-            GitHubTitle.BackColor = System.Drawing.Color.Transparent;
-            GitHubTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            GitHubTitle.Location = new System.Drawing.Point(12, 69);
-            GitHubTitle.Name = "GitHubTitle";
-            GitHubTitle.Size = new System.Drawing.Size(85, 30);
-            GitHubTitle.TabIndex = 5;
-            GitHubTitle.Text = "GitHub:";
-            GitHubTitle.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            RepoTitleLbl.BackColor = System.Drawing.Color.Transparent;
+            RepoTitleLbl.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
+            RepoTitleLbl.Location = new System.Drawing.Point(12, 69);
+            RepoTitleLbl.Name = "RepoTitleLbl";
+            RepoTitleLbl.Size = new System.Drawing.Size(85, 30);
+            RepoTitleLbl.TabIndex = 5;
+            RepoTitleLbl.Text = "Repo:";
+            RepoTitleLbl.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // IconsTitle
+            // IconsTitleLbl
             // 
-            IconsTitle.BackColor = System.Drawing.Color.Transparent;
-            IconsTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            IconsTitle.Location = new System.Drawing.Point(12, 99);
-            IconsTitle.Name = "IconsTitle";
-            IconsTitle.Size = new System.Drawing.Size(85, 30);
-            IconsTitle.TabIndex = 4;
-            IconsTitle.Text = "Icons:";
-            IconsTitle.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            IconsTitleLbl.BackColor = System.Drawing.Color.Transparent;
+            IconsTitleLbl.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
+            IconsTitleLbl.Location = new System.Drawing.Point(12, 99);
+            IconsTitleLbl.Name = "IconsTitleLbl";
+            IconsTitleLbl.Size = new System.Drawing.Size(85, 30);
+            IconsTitleLbl.TabIndex = 4;
+            IconsTitleLbl.Text = "Icons:";
+            IconsTitleLbl.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // VersionTitle
+            // VersionTitleLbl
             // 
-            VersionTitle.BackColor = System.Drawing.Color.Transparent;
-            VersionTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            VersionTitle.Location = new System.Drawing.Point(12, 39);
-            VersionTitle.Name = "VersionTitle";
-            VersionTitle.Size = new System.Drawing.Size(85, 30);
-            VersionTitle.TabIndex = 2;
-            VersionTitle.Text = "Version:";
-            VersionTitle.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            VersionTitleLbl.BackColor = System.Drawing.Color.Transparent;
+            VersionTitleLbl.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
+            VersionTitleLbl.Location = new System.Drawing.Point(12, 39);
+            VersionTitleLbl.Name = "VersionTitleLbl";
+            VersionTitleLbl.Size = new System.Drawing.Size(85, 30);
+            VersionTitleLbl.TabIndex = 2;
+            VersionTitleLbl.Text = "Version:";
+            VersionTitleLbl.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // ArchetypeTitle
+            // ArchetypeTitleLbl
             // 
-            ArchetypeTitle.BackColor = System.Drawing.Color.Transparent;
-            ArchetypeTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
-            ArchetypeTitle.Location = new System.Drawing.Point(12, 9);
-            ArchetypeTitle.Name = "ArchetypeTitle";
-            ArchetypeTitle.Size = new System.Drawing.Size(85, 30);
-            ArchetypeTitle.TabIndex = 1;
-            ArchetypeTitle.Text = "Archetype:";
-            ArchetypeTitle.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            ArchetypeTitleLbl.BackColor = System.Drawing.Color.Transparent;
+            ArchetypeTitleLbl.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold);
+            ArchetypeTitleLbl.Location = new System.Drawing.Point(12, 9);
+            ArchetypeTitleLbl.Name = "ArchetypeTitleLbl";
+            ArchetypeTitleLbl.Size = new System.Drawing.Size(85, 30);
+            ArchetypeTitleLbl.TabIndex = 1;
+            ArchetypeTitleLbl.Text = "Archetype:";
+            ArchetypeTitleLbl.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // AboutFrm
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            ClientSize = new System.Drawing.Size(374, 141);
-            Controls.Add(GitHubLbl);
+            ClientSize = new System.Drawing.Size(384, 141);
+            Controls.Add(RepoLbl);
             Controls.Add(IconsLbl);
-            Controls.Add(ArchetypeTitle);
+            Controls.Add(ArchetypeTitleLbl);
             Controls.Add(VersionLbl);
-            Controls.Add(VersionTitle);
+            Controls.Add(VersionTitleLbl);
             Controls.Add(ArchetypeLbl);
-            Controls.Add(IconsTitle);
-            Controls.Add(GitHubTitle);
+            Controls.Add(IconsTitleLbl);
+            Controls.Add(RepoTitleLbl);
             ForeColor = System.Drawing.Color.Black;
             FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             Icon = (System.Drawing.Icon)resources.GetObject("$this.Icon");
@@ -154,20 +156,20 @@ namespace SignatureMaker
             MinimizeBox = false;
             Name = "AboutFrm";
             StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            Text = "ItsBrank's Signature Maker - About";
+            Text = "ItsBrank's Signature Maker | About";
             TopMost = true;
             Load += AboutFrm_Load;
             ResumeLayout(false);
         }
 
         #endregion
-        private System.Windows.Forms.Label GitHubLbl;
+        private System.Windows.Forms.Label RepoLbl;
         private System.Windows.Forms.Label IconsLbl;
         private System.Windows.Forms.Label VersionLbl;
         private System.Windows.Forms.Label ArchetypeLbl;
-        private System.Windows.Forms.Label GitHubTitle;
-        private System.Windows.Forms.Label IconsTitle;
-        private System.Windows.Forms.Label VersionTitle;
-        private System.Windows.Forms.Label ArchetypeTitle;
+        private System.Windows.Forms.Label RepoTitleLbl;
+        private System.Windows.Forms.Label IconsTitleLbl;
+        private System.Windows.Forms.Label VersionTitleLbl;
+        private System.Windows.Forms.Label ArchetypeTitleLbl;
     }
 }
